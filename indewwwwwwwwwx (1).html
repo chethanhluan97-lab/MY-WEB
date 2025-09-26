@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Ngày mới vui vẻ</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-image: url("file:///C:/Users/luanct/Desktop/Capture.jpg");
+      background-size: cover;
+      background-position: center;
+      text-align: center;
+      padding: 200px;
+    }
+    h1 {
+      color: red;
+      font-size: 80px;
+      text-shadow: 3px 3px 6px black;
+    }
+    button {
+      padding: 30px 60px;
+      background: green;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 40px;
+    }
+    button:hover {
+      background: lightblue;
+      color: black;
+    }
+    /* Custom alert */
+    .custom-alert {
+      display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      text-align: center;
+      width: 400px;
+      z-index: 1000;
+    }
+    .custom-alert h2 {
+      margin: 0 0 15px 0;
+      color: red;
+    }
+    .custom-alert p {
+      margin: 10px 0;
+      color: black;
+      font-size: 20px;
+    }
+    .close-btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: red;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .close-btn:hover {
+      background: darkred;
+    }
+    .overlay {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+      z-index: 999;
+    }
+  </style>
+</head>
+<body>
+  <h1>THẰNG LOL BẢO CÓ NGU KHÔNG</h1>
+  <button onclick="showAlert()">Nhấn nếu bạn đồng ý</button>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Custom Alert -->
+  <div class="custom-alert" id="customAlert">
+    <h2>Thông báo</h2>
+    <p>CẢM ƠN Ý KIẾN CỦA BẠN</p>
+    <button class="close-btn" onclick="closeAlert()">Đóng</button>
+  </div>
+
+  <script>
+    function showAlert() {
+      document.getElementById("customAlert").style.display = "block";
+      document.getElementById("overlay").style.display = "block";
+    }
+    function closeAlert() {
+      document.getElementById("customAlert").style.display = "none";
+      document.getElementById("overlay").style.display = "none";
+    }
+  </script>
+</body>
+</html>
